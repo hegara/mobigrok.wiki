@@ -1,11 +1,16 @@
 # hiredis-node on windows
-https://github.com/koenvandesande/hiredis is the fork of hiredis-node for windows
+
+## Background
+
+According to https://github.com/redis/hiredis-node/issues/46, original hiredis-node isn't designed for windows. However with MS' effort, redis actually has a version for windows so there's https://github.com/koenvandesande/hiredis, the fork of hiredis-node on windows.
 
 `git clone --recursive https://github.com/koenvandesande/hiredis.git`
 
 `node "C:\tools\nodejs\node_modules\npm\bin\node-gyp-bin\\..\..\node_modules\node-gyp\bin\node-gyp.js" configure`
 
 `node "C:\tools\nodejs\node_modules\npm\bin\node-gyp-bin\\..\..\node_modules\node-gyp\bin\node-gyp.js" build`
+
+## Build issues
 
 * **MSBUILD : error MSB3411: Could not load the Visual C++ component "VCBuild.exe".**
 
